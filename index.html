@@ -2,251 +2,76 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HazenNumbers | Premium SMS</title>
-    
-    <!-- Bibliotecas de Animação e E-mail -->
-    <link rel="stylesheet" href="https://unpkg.com" />
+    <title>HazenNumbers | O PAI ESTÁ ON</title>
     <script src="https://jsdelivr.net"></script>
-    <link rel="stylesheet" href="https://cloudflare.com">
-
     <style>
-        :root {
-            --primary: #6c5ce7;
-            --dark: #0a0a12;
-            --accent: #00d2ff;
-            --glass: rgba(255, 255, 255, 0.05);
-        }
-
-        body {
-            background-color: var(--dark);
-            color: white;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            overflow-x: hidden;
-            scroll-behavior: smooth;
-        }
-
-        /* Menu Superior */
-        nav {
-            background: rgba(0, 0, 0, 0.9);
-            padding: 15px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            border-bottom: 2px solid var(--primary);
-            backdrop-filter: blur(10px);
-        }
-
-        .logo { font-size: 1.6rem; font-weight: 800; letter-spacing: 2px; }
-        .logo span { color: var(--accent); }
-
-        /* Hero Section */
-        .hero {
-            height: 85vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            background: radial-gradient(circle at center, #1e1e3f 0%, var(--dark) 100%);
-            padding: 0 20px;
-        }
-
-        .auth-card {
-            background: var(--glass);
-            padding: 35px;
-            border-radius: 20px;
-            border: 1px solid var(--primary);
-            box-shadow: 0 0 40px rgba(108, 92, 231, 0.3);
-            max-width: 420px;
-            width: 100%;
-            margin-top: 30px;
-            backdrop-filter: blur(5px);
-        }
-
-        input {
-            width: 100%;
-            padding: 15px;
-            margin: 15px 0;
-            border-radius: 10px;
-            border: 1px solid #333;
-            background: #161625;
-            color: white;
-            box-sizing: border-box;
-            outline: none;
-        }
-
-        input:focus { border-color: var(--accent); }
-
-        .btn-main {
-            width: 100%;
-            padding: 16px;
-            border-radius: 10px;
-            border: none;
-            background: linear-gradient(90deg, var(--primary), #a29bfe);
-            color: white;
-            font-weight: bold;
-            cursor: pointer;
-            transition: 0.4s;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .btn-main:hover { transform: scale(1.03); box-shadow: 0 0 25px var(--primary); }
-
-        /* Seção de Pesquisa */
-        .search-container { padding: 80px 5%; text-align: center; background: #0d0d1a; }
-        .search-bar { max-width: 500px; margin-bottom: 40px; border: 2px solid var(--primary); }
-
-        .countries-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-            gap: 25px;
-            max-width: 1200px;
-            margin: auto;
-        }
-
-        .country-card {
-            background: var(--glass);
-            padding: 30px;
-            border-radius: 18px;
-            border: 1px solid #222;
-            transition: 0.3s;
-            text-align: center;
-        }
-
-        .country-card:hover { 
-            border-color: var(--accent); 
-            transform: translateY(-10px);
-            background: rgba(108, 92, 231, 0.1);
-        }
-
-        /* História */
-        .history { padding: 100px 10%; line-height: 1.8; text-align: center; background: var(--dark); }
-        .history h2 { color: var(--accent); font-size: 2rem; margin-bottom: 20px; }
-
-        /* Rodapé */
-        footer {
-            background: #000;
-            padding: 60px 5%;
-            text-align: center;
-            border-top: 3px solid var(--primary);
-        }
-
-        .contact-link { color: var(--accent); text-decoration: none; font-weight: bold; font-size: 1.1rem; }
-        .by-hazen { margin-top: 40px; font-size: 0.8rem; opacity: 0.5; letter-spacing: 4px; color: var(--primary); }
+        body { background: #0a0a12; color: white; font-family: sans-serif; text-align: center; margin: 0; }
+        .container { padding: 20px; }
+        .card { background: #161625; padding: 30px; border-radius: 15px; border: 1px solid #6c5ce7; display: inline-block; margin-top: 50px; width: 90%; max-width: 400px; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border-radius: 8px; border: 1px solid #333; background: #000; color: white; box-sizing: border-box; }
+        button { width: 100%; padding: 15px; border-radius: 8px; border: none; background: #6c5ce7; color: white; font-weight: bold; cursor: pointer; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 20px; }
+        .item { background: #1a1a2e; padding: 15px; border-radius: 10px; border: 1px solid #222; }
     </style>
 </head>
 <body>
 
-<nav>
-    <div class="logo">HAZEN<span>DVXZ</span></div>
-    <a href="https://wa.me" target="_blank" style="text-decoration:none;"><button style="padding: 10px 25px; background: var(--primary); border:none; color:white; border-radius:8px; cursor:pointer; font-weight:bold;">WHATSAPP</button></a>
-</nav>
-
-<section class="hero" data-aos="zoom-in">
-    <h1 style="font-size: 3rem; margin: 0;">O PAI ESTÁ AQUI.</h1>
-    <p style="color: var(--accent); font-weight: bold;">Tecnologia HeroSMS integrada por hazendvxz</p>
+<div class="container">
+    <h1 style="color:#00d2ff">HAZEN<span>DVXZ</span></h1>
     
-    <div class="auth-card">
-        <h3 style="margin:0;">Área de Acesso</h3>
-        <p style="font-size: 0.85rem; color: #ccc; margin-top: 10px;">Enviaremos uma senha criptografada para seu e-mail.</p>
-        <input type="email" id="userEmail" placeholder="Digite seu e-mail para entrar">
-        <button class="btn-main" onclick="sendPassword()">GERAR CHAVE SEGURA</button>
+    <div class="card">
+        <h3>🔑 Gerar Chave de Acesso</h3>
+        <input type="email" id="userEmail" placeholder="Seu e-mail">
+        <button onclick="sendPassword()">ENVIAR SENHA AGORA</button>
     </div>
-</section>
 
-<section id="search" class="search-container" data-aos="fade-up">
-    <h2><i class="fa-solid fa-magnifying-glass"></i> Pesquisar Países</h2>
-    <center><input type="text" id="searchInput" class="search-bar" placeholder="Ex: Brasil, Russia, Angola..." onkeyup="filterCountries()"></center>
-    <div class="countries-grid" id="countryList">
-        <!-- Países injetados via JS -->
+    <div style="margin-top: 40px;">
+        <h3>🌍 Países HeroSMS</h3>
+        <input type="text" id="busca" placeholder="Pesquisar país..." onkeyup="filter()">
+        <div class="grid" id="lista">
+            <div class="item">Brasil <br><button onclick="puxar('Brasil')" style="padding:5px; margin-top:5px; font-size:10px;">Puxar</button></div>
+            <div class="item">Rússia <br><button onclick="puxar('Rússia')" style="padding:5px; margin-top:5px; font-size:10px;">Puxar</button></div>
+            <div class="item">Angola <br><button onclick="puxar('Angola')" style="padding:5px; margin-top:5px; font-size:10px;">Puxar</button></div>
+            <div class="item">USA <br><button onclick="puxar('USA')" style="padding:5px; margin-top:5px; font-size:10px;">Puxar</button></div>
+        </div>
     </div>
-</section>
 
-<section class="history" data-aos="fade-right">
-    <h2>📜 Nossa História</h2>
-    <p style="max-width: 800px; margin: auto; font-size: 1.1rem;">
-        O <strong>HazenNumbers</strong> nasceu da visão de <strong>hazendvxz</strong> em criar a plataforma de números virtuais mais rápida e segura do Brasil. Utilizando a robusta API da HeroSMS, desenvolvemos um sistema onde a privacidade do usuário é a prioridade número um. Cada integração foi pensada para que você receba seu código de verificação em segundos, com suporte direto e transparência total. O pai tá on, e a segurança está garantida.
-    </p>
-</section>
-
-<footer>
-    <div data-aos="fade-up">
-        <h3 style="color: var(--primary);">SUPORTE OFICIAL</h3>
-        <p>E-mail: <a href="mailto:suporthazen1@gmail.com" class="contact-link">suporthazen1@gmail.com</a></p>
-        <p>WhatsApp: <a href="https://wa.me" class="contact-link">11 965235499</a></p>
-        <div class="by-hazen">DEVELOPED BY HAZENDVXZ | © 2024</div>
+    <div style="padding: 40px; font-size: 12px; opacity: 0.5;">
+        <p>Suporte: suporthazen1@gmail.com | Whats: 11965235499</p>
+        <p>Developed by hazendvxz</p>
     </div>
-</footer>
+</div>
 
-<script src="https://unpkg.com"></script>
 <script>
-    AOS.init({ duration: 1200 });
-
-    // --- CONFIGURAÇÃO EMAILJS ---
-    // Chaves extraídas dos seus prints
-    const PUBLIC_KEY = "t9SqMrvo3LIgGA1Ib"; 
-    const SERVICE_ID = "service_n335wus"; 
-    const TEMPLATE_ID = "template_7unh77p"; // Substitua caso mude o template
-
-    emailjs.init(PUBLIC_KEY);
+    // Chaves que você mandou nos prints
+    emailjs.init("t9SqMrvo3LIgGA1Ib");
 
     function sendPassword() {
         const email = document.getElementById('userEmail').value;
-        if(!email.includes("@")) return alert("⚠️ Digite um e-mail válido!");
+        const pass = "HZN-" + Math.floor(1000 + Math.random() * 9000);
 
-        // Gera senha exclusiva Hazen
-        const randomPass = "HAZEN-" + Math.floor(10000 + Math.random() * 90000);
-
-        emailjs.send(SERVICE_ID, TEMPLATE_ID, {
+        emailjs.send("service_n335wus", "template_7unh77p", {
             to_email: email,
-            senha_acesso: randomPass
+            senha_acesso: pass
         }).then(() => {
-            alert("🚀 SUCESSO! A senha [" + randomPass + "] foi enviada para " + email);
-            localStorage.setItem("hazen_token", randomPass);
-        }, (err) => {
-            alert("❌ Erro ao enviar. Verifique se o Template ID está correto.");
+            alert("✅ Senha enviada para: " + email);
+        }).catch((err) => {
+            alert("Erro: Verifique sua internet ou chaves.");
         });
     }
 
-    // --- LISTA DE PAÍSES (API HeroSMS) ---
-    const countries = [
-        { name: "Brasil", id: "0" }, { name: "Rússia", id: "1" }, { name: "USA", id: "12" },
-        { name: "Angola", id: "43" }, { name: "Portugal", id: "62" }, { name: "Indonésia", id: "22" },
-        { name: "Argentina", id: "39" }, { name: "Reino Unido", id: "15" }, { name: "França", id: "78" }
-    ];
+    function puxar(pais) {
+        window.location.href = "https://wa.me+" + pais;
+    }
 
-    function displayCountries(list) {
-        const grid = document.getElementById('countryList');
-        grid.innerHTML = "";
-        list.forEach(c => {
-            grid.innerHTML += `
-                <div class="country-card" data-aos="zoom-in">
-                    <i class="fa-solid fa-globe" style="font-size:2.5rem; color:var(--accent); margin-bottom:15px;"></i>
-                    <h3 style="margin:10px 0;">${c.name}</h3>
-                    <p style="font-size:0.8rem; color:#00ff00;">● DISPONÍVEL</p>
-                    <button onclick="window.location.href='https://wa.me?text=Opa+hazendvxz,+quero+numero+do+${c.name}'" 
-                            style="margin-top:15px; padding:10px; width:100%; background:none; border:1px solid var(--accent); color:white; border-radius:8px; cursor:pointer;">
-                        PUXAR CÓDIGO
-                    </button>
-                </div>
-            `;
+    function filter() {
+        let val = document.getElementById('busca').value.toLowerCase();
+        let items = document.querySelectorAll('.item');
+        items.forEach(i => {
+            i.style.display = i.innerText.toLowerCase().includes(val) ? "block" : "none";
         });
     }
-
-    function filterCountries() {
-        const term = document.getElementById('searchInput').value.toLowerCase();
-        const filtered = countries.filter(c => c.name.toLowerCase().includes(term));
-        displayCountries(filtered);
-    }
-
-    // Inicializar site
-    displayCountries(countries);
 </script>
+
 </body>
 </html>
